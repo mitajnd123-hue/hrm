@@ -1,0 +1,60 @@
+/* Navbar.css - Professional HRM Styles */
+
+/* Pulse Animation for Notifications */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Modern Navbar Styles */
+.modern-navbar {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+}
+
+/* Profile Edit Hint Animation */
+div[style*="cursor: pointer"]:hover .edit-hint {
+  opacity: 1 !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .modern-navbar > div {
+    padding: 12px 20px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .modern-navbar > div {
+    padding: 10px 16px !important;
+    flex-wrap: wrap;
+  }
+  
+  /* Hide breadcrumbs on mobile */
+  .modern-navbar > div > div:nth-child(2) {
+    display: none !important;
+  }
+  
+  /* Adjust date display */
+  .modern-navbar button span {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .modern-navbar {
+    min-height: 60px !important;
+  }
+  
+  .modern-navbar > div {
+    padding: 8px 12px !important;
+  }
+  
+  /* Hide settings on very small screens */
+  .modern-navbar > div > div:last-child > button:nth-last-child(3) {
+    display: none !important;
+  }
+}
